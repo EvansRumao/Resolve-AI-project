@@ -1,9 +1,14 @@
 const Ticket = require("../models/Ticket");
-const KnowledgeArticle = require("/Users/evansrumao/Desktop/resolve-ai/backend/src/models/ KnowledgeArticle.js");
 
-const {analyzeTicketWithGemini} = require("/Users/evansrumao/Desktop/resolve-ai/backend/src/services/aiService.js");
+const KnowledgeArticle = require("../models/KnowledgeArticle");
 
-const {retrieveRelevantKnowledge} = require("/Users/evansrumao/Desktop/resolve-ai/backend/src/services/retrievalService.js");
+const {
+  analyzeTicketWithGemini
+} = require("../services/aiService");
+
+const {
+  retrieveRelevantKnowledge
+} = require("../services/retrievalService");
 
 
 const analyzeTicket = async (req, res) => {

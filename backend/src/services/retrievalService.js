@@ -1,4 +1,4 @@
-const KnowledgeArticle = require("/Users/evansrumao/Desktop/resolve-ai/backend/src/models/ KnowledgeArticle.js");
+const KnowledgeArticle = require("../models/ KnowledgeArticle.js");
 
 
 // 🔎 Normalize text

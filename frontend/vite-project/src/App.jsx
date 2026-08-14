@@ -1,11 +1,11 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Layout from "/Users/evansrumao/Desktop/resolve-ai/frontend/vite-project/src/components/Layout.jsx";
-import Dashboard from "/Users/evansrumao/Desktop/resolve-ai/frontend/vite-project/src/pages/ Dashboard.jsx";
-import Tickets from "/Users/evansrumao/Desktop/resolve-ai/frontend/vite-project/src/pages/Tickets.jsx";
-import CreateTicket from "/Users/evansrumao/Desktop/resolve-ai/frontend/vite-project/src/pages/CreateTicket.jsx";
-import TicketDetails from "/Users/evansrumao/Desktop/resolve-ai/frontend/vite-project/src/pages/TicketDetails.jsx";
-import KnowledgeBase from "/Users/evansrumao/Desktop/resolve-ai/frontend/vite-project/src/pages/KnowledgeBase.jsx";
+import Layout from "./components/Layout";
+import Dashboard from "./pages/Dashboard";
+import Tickets from "./pages/Tickets";
+import CreateTicket from "./pages/CreateTicket";
+import TicketDetails from "./pages/TicketDetails";
+import KnowledgeBase from "./pages/KnowledgeBase";
 import KnowledgeArticle from "./pages/KnowledgeArticle";
 import CreateKnowledgeArticle from "./pages/CreateKnowledgeArticle";
 import EditKnowledgeArticle from "./pages/EditKnowledgeArticle";
