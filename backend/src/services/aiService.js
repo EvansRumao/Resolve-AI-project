@@ -108,7 +108,7 @@ Return JSON using EXACTLY this structure:
 
 
   const response = await ai.models.generateContent({
-    model: "gemini-3.5-flash",
+    model: "gemini-3.1-flash",
     contents: prompt,
     config: {
       temperature: 0.2
